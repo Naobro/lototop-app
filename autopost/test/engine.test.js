@@ -84,3 +84,10 @@ test('miniloto bands include 30 and 31 in group 20 without changing loto6',()=>{
  const E=require('../engine');assert.equal(E.band(30,'miniloto'),20);assert.equal(E.band(31,'miniloto'),20);assert.equal(E.band(30,'loto6'),30);
  const d=E.loadDraws('miniloto','2026-10-02'),p=E.lotoForecast('miniloto',d);assert.equal(p.patterns.length,5);assert(p.tickets.every(t=>!t.pattern.includes(30)&&E.validLoto(t.numbers,d,'miniloto')));
 });
+
+test('December 2 sparse first-position transitions still produce five patterns and ten compliant tickets',()=>{
+ const E=require('../engine'),d=E.loadDraws('loto6','2026-12-02'),t=E.transitions(d,6,'loto6');
+ assert.equal(t[0].total,0);assert.equal(t[0].sampleSize,24);
+ const p=E.lotoForecast('loto6',d);assert.equal(p.patterns.length,5);assert.equal(p.tickets.length,10);
+ for(const x of p.tickets)assert(E.validLoto(x.numbers,d,'loto6'));
+});
