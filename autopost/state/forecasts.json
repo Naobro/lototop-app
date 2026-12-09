@@ -129384,5 +129384,2905 @@
     },
     "noteKey": "n81225d0a0903",
     "source": "https://note.com/naobillion/n/n81225d0a0903"
+  },
+  "2026-12-10": {
+    "date": "2026-12-10",
+    "basisDate": "2026-12-09",
+    "version": "24-transition-sa-position-v2",
+    "published": false,
+    "games": {
+      "loto6": {
+        "selection": {
+          "tierLabels": [
+            "S",
+            "A"
+          ],
+          "tierPicks": {
+            "S": [
+              11,
+              40,
+              14,
+              23,
+              35,
+              34,
+              9,
+              15,
+              21
+            ],
+            "A": [
+              4,
+              6,
+              24,
+              37,
+              36,
+              41,
+              42,
+              1,
+              8,
+              3,
+              5,
+              19,
+              22,
+              13,
+              2,
+              27,
+              10,
+              16,
+              20,
+              29,
+              32
+            ]
+          },
+          "selected": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            27,
+            29,
+            32,
+            34,
+            35,
+            36,
+            37,
+            40,
+            41,
+            42
+          ],
+          "cut": [
+            7,
+            12,
+            17,
+            18,
+            25,
+            26,
+            28,
+            30,
+            31,
+            33,
+            38,
+            39,
+            43
+          ],
+          "selectedCount": 30,
+          "maxNumber": 43,
+          "mainCount": 6,
+          "oddsBase": 6096454,
+          "oddsSelected": 593775,
+          "oddsImprovement": 10.3
+        },
+        "transitions": [
+          {
+            "position": 1,
+            "current": 1,
+            "total": 18,
+            "rates": {
+              "1": 0.7222222222222222,
+              "10": 0.2222222222222222,
+              "20": 0.05555555555555555,
+              "30": 0
+            }
+          },
+          {
+            "position": 2,
+            "current": 1,
+            "total": 10,
+            "rates": {
+              "1": 0.6,
+              "10": 0.3,
+              "20": 0.1,
+              "30": 0
+            }
+          },
+          {
+            "position": 3,
+            "current": 10,
+            "total": 13,
+            "rates": {
+              "1": 0.07692307692307693,
+              "10": 0.6153846153846154,
+              "20": 0.23076923076923078,
+              "30": 0.07692307692307693
+            }
+          },
+          {
+            "position": 4,
+            "current": 20,
+            "total": 12,
+            "rates": {
+              "1": 0,
+              "10": 0.25,
+              "20": 0.5,
+              "30": 0.25
+            }
+          },
+          {
+            "position": 5,
+            "current": 30,
+            "total": 15,
+            "rates": {
+              "1": 0,
+              "10": 0,
+              "20": 0.4,
+              "30": 0.6
+            }
+          },
+          {
+            "position": 6,
+            "current": 30,
+            "total": 21,
+            "rates": {
+              "1": 0,
+              "10": 0,
+              "20": 0.09523809523809523,
+              "30": 0.9047619047619048
+            }
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": [
+              1,
+              1,
+              10,
+              20,
+              30,
+              30
+            ],
+            "score": 0.07238095238095238
+          },
+          {
+            "pattern": [
+              1,
+              1,
+              10,
+              20,
+              20,
+              30
+            ],
+            "score": 0.04825396825396826
+          },
+          {
+            "pattern": [
+              1,
+              1,
+              10,
+              30,
+              30,
+              30
+            ],
+            "score": 0.03619047619047619
+          },
+          {
+            "pattern": [
+              1,
+              10,
+              10,
+              20,
+              30,
+              30
+            ],
+            "score": 0.03619047619047619
+          },
+          {
+            "pattern": [
+              1,
+              1,
+              20,
+              20,
+              30,
+              30
+            ],
+            "score": 0.02714285714285714
+          }
+        ],
+        "tickets": [
+          {
+            "numbers": [
+              6,
+              9,
+              14,
+              29,
+              35,
+              40
+            ],
+            "sab": "ASSASS",
+            "pull": [
+              9,
+              40
+            ],
+            "consecutive": [],
+            "triple": false,
+            "tails": [
+              [
+                9,
+                29
+              ]
+            ],
+            "cold": [
+              6
+            ],
+            "gaps": {
+              "6": 13,
+              "9": 0,
+              "14": 1,
+              "29": 6,
+              "35": 1,
+              "40": 0
+            },
+            "pattern": [
+              1,
+              1,
+              10,
+              20,
+              30,
+              30
+            ],
+            "sum": 133,
+            "zones": [
+              2,
+              1,
+              3
+            ],
+            "tailCounts": [
+              1,
+              1,
+              1,
+              1,
+              2
+            ]
+          },
+          {
+            "numbers": [
+              5,
+              8,
+              15,
+              29,
+              34,
+              40
+            ],
+            "sab": "AASASS",
+            "pull": [
+              40
+            ],
+            "consecutive": [],
+            "triple": false,
+            "tails": [
+              [
+                5,
+                15
+              ]
+            ],
+            "cold": [],
+            "gaps": {
+              "5": 3,
+              "8": 7,
+              "15": 3,
+              "29": 6,
+              "34": 2,
+              "40": 0
+            },
+            "pattern": [
+              1,
+              1,
+              10,
+              20,
+              30,
+              30
+            ],
+            "sum": 131,
+            "zones": [
+              2,
+              1,
+              3
+            ],
+            "tailCounts": [
+              1,
+              1,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "numbers": [
+              8,
+              9,
+              11,
+              21,
+              23,
+              37
+            ],
+            "sab": "ASSSSA",
+            "pull": [
+              9,
+              21
+            ],
+            "consecutive": [
+              [
+                8,
+                9
+              ]
+            ],
+            "triple": false,
+            "tails": [
+              [
+                11,
+                21
+              ]
+            ],
+            "cold": [],
+            "gaps": {
+              "8": 7,
+              "9": 0,
+              "11": 8,
+              "21": 0,
+              "23": 1,
+              "37": 8
+            },
+            "pattern": [
+              1,
+              1,
+              10,
+              20,
+              20,
+              30
+            ],
+            "sum": 109,
+            "zones": [
+              3,
+              2,
+              1
+            ],
+            "tailCounts": [
+              2,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "numbers": [
+              4,
+              6,
+              11,
+              23,
+              24,
+              40
+            ],
+            "sab": "AASSAS",
+            "pull": [
+              40
+            ],
+            "consecutive": [
+              [
+                23,
+                24
+              ]
+            ],
+            "triple": false,
+            "tails": [
+              [
+                4,
+                24
+              ]
+            ],
+            "cold": [
+              6
+            ],
+            "gaps": {
+              "4": 6,
+              "6": 13,
+              "11": 8,
+              "23": 1,
+              "24": 2,
+              "40": 0
+            },
+            "pattern": [
+              1,
+              1,
+              10,
+              20,
+              20,
+              30
+            ],
+            "sum": 108,
+            "zones": [
+              3,
+              2,
+              1
+            ],
+            "tailCounts": [
+              1,
+              1,
+              1,
+              2,
+              1
+            ]
+          },
+          {
+            "numbers": [
+              1,
+              9,
+              14,
+              34,
+              36,
+              40
+            ],
+            "sab": "ASSSAS",
+            "pull": [
+              9,
+              40
+            ],
+            "consecutive": [],
+            "triple": false,
+            "tails": [
+              [
+                14,
+                34
+              ]
+            ],
+            "cold": [],
+            "gaps": {
+              "1": 5,
+              "9": 0,
+              "14": 1,
+              "34": 2,
+              "36": 2,
+              "40": 0
+            },
+            "pattern": [
+              1,
+              1,
+              10,
+              30,
+              30,
+              30
+            ],
+            "sum": 134,
+            "zones": [
+              2,
+              1,
+              3
+            ],
+            "tailCounts": [
+              1,
+              1,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "numbers": [
+              8,
+              9,
+              19,
+              35,
+              41,
+              42
+            ],
+            "sab": "ASASAA",
+            "pull": [
+              9,
+              41
+            ],
+            "consecutive": [
+              [
+                8,
+                9
+              ],
+              [
+                41,
+                42
+              ]
+            ],
+            "triple": false,
+            "tails": [
+              [
+                9,
+                19
+              ]
+            ],
+            "cold": [
+              19
+            ],
+            "gaps": {
+              "8": 7,
+              "9": 0,
+              "19": 12,
+              "35": 1,
+              "41": 0,
+              "42": 3
+            },
+            "pattern": [
+              1,
+              1,
+              10,
+              30,
+              30,
+              30
+            ],
+            "sum": 154,
+            "zones": [
+              2,
+              1,
+              3
+            ],
+            "tailCounts": [
+              1,
+              1,
+              1,
+              1,
+              2
+            ]
+          },
+          {
+            "numbers": [
+              3,
+              14,
+              15,
+              23,
+              37,
+              40
+            ],
+            "sab": "ASSSAS",
+            "pull": [
+              3,
+              40
+            ],
+            "consecutive": [
+              [
+                14,
+                15
+              ]
+            ],
+            "triple": false,
+            "tails": [
+              [
+                3,
+                23
+              ]
+            ],
+            "cold": [],
+            "gaps": {
+              "3": 0,
+              "14": 1,
+              "15": 3,
+              "23": 1,
+              "37": 8,
+              "40": 0
+            },
+            "pattern": [
+              1,
+              10,
+              10,
+              20,
+              30,
+              30
+            ],
+            "sum": 132,
+            "zones": [
+              1,
+              3,
+              2
+            ],
+            "tailCounts": [
+              1,
+              2,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "numbers": [
+              9,
+              16,
+              19,
+              27,
+              32,
+              34
+            ],
+            "sab": "SAAAAS",
+            "pull": [
+              9
+            ],
+            "consecutive": [],
+            "triple": false,
+            "tails": [
+              [
+                9,
+                19
+              ]
+            ],
+            "cold": [
+              16,
+              19
+            ],
+            "gaps": {
+              "9": 0,
+              "16": 13,
+              "19": 12,
+              "27": 3,
+              "32": 2,
+              "34": 2
+            },
+            "pattern": [
+              1,
+              10,
+              10,
+              20,
+              30,
+              30
+            ],
+            "sum": 137,
+            "zones": [
+              1,
+              3,
+              2
+            ],
+            "tailCounts": [
+              1,
+              1,
+              1,
+              1,
+              2
+            ]
+          },
+          {
+            "numbers": [
+              5,
+              6,
+              23,
+              29,
+              34,
+              35
+            ],
+            "sab": "AASASS",
+            "pull": [],
+            "consecutive": [
+              [
+                5,
+                6
+              ],
+              [
+                34,
+                35
+              ]
+            ],
+            "triple": false,
+            "tails": [
+              [
+                5,
+                35
+              ]
+            ],
+            "cold": [
+              6
+            ],
+            "gaps": {
+              "5": 3,
+              "6": 13,
+              "23": 1,
+              "29": 6,
+              "34": 2,
+              "35": 1
+            },
+            "pattern": [
+              1,
+              1,
+              20,
+              20,
+              30,
+              30
+            ],
+            "sum": 132,
+            "zones": [
+              2,
+              1,
+              3
+            ],
+            "tailCounts": [
+              1,
+              1,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "numbers": [
+              1,
+              4,
+              23,
+              29,
+              35,
+              40
+            ],
+            "sab": "AASASS",
+            "pull": [
+              40
+            ],
+            "consecutive": [],
+            "triple": false,
+            "tails": [],
+            "cold": [],
+            "gaps": {
+              "1": 5,
+              "4": 6,
+              "23": 1,
+              "29": 6,
+              "35": 1,
+              "40": 0
+            },
+            "pattern": [
+              1,
+              1,
+              20,
+              20,
+              30,
+              30
+            ],
+            "sum": 132,
+            "zones": [
+              2,
+              1,
+              3
+            ],
+            "tailCounts": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "diagnostics": [
+          {
+            "number": 1,
+            "tier": "A",
+            "count": 3,
+            "gap": 5,
+            "positions": [
+              {
+                "position": 1,
+                "count": 3,
+                "rank": 2
+              }
+            ],
+            "positionScore": 4,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 2,
+            "tier": "A",
+            "count": 3,
+            "gap": 11,
+            "positions": [
+              {
+                "position": 1,
+                "count": 2,
+                "rank": 5
+              },
+              {
+                "position": 2,
+                "count": 1,
+                "rank": 7
+              }
+            ],
+            "positionScore": 1,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 3,
+            "tier": "A",
+            "count": 3,
+            "gap": 0,
+            "positions": [
+              {
+                "position": 1,
+                "count": 3,
+                "rank": 2
+              }
+            ],
+            "positionScore": 3,
+            "selected": true,
+            "previous": true
+          },
+          {
+            "number": 4,
+            "tier": "A",
+            "count": 4,
+            "gap": 6,
+            "positions": [
+              {
+                "position": 1,
+                "count": 4,
+                "rank": 1
+              }
+            ],
+            "positionScore": 5,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 5,
+            "tier": "A",
+            "count": 4,
+            "gap": 3,
+            "positions": [
+              {
+                "position": 1,
+                "count": 3,
+                "rank": 2
+              },
+              {
+                "position": 2,
+                "count": 1,
+                "rank": 7
+              }
+            ],
+            "positionScore": 2,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 6,
+            "tier": "A",
+            "count": 4,
+            "gap": 13,
+            "positions": [
+              {
+                "position": 1,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 2,
+                "count": 3,
+                "rank": 1
+              }
+            ],
+            "positionScore": 5,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 7,
+            "tier": "B",
+            "count": 2,
+            "gap": 9,
+            "positions": [
+              {
+                "position": 1,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 2,
+                "count": 1,
+                "rank": 7
+              }
+            ],
+            "positionScore": 0,
+            "selected": false,
+            "previous": false
+          },
+          {
+            "number": 8,
+            "tier": "A",
+            "count": 4,
+            "gap": 7,
+            "positions": [
+              {
+                "position": 2,
+                "count": 2,
+                "rank": 4
+              },
+              {
+                "position": 3,
+                "count": 2,
+                "rank": 5
+              }
+            ],
+            "positionScore": 3,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 9,
+            "tier": "S",
+            "count": 5,
+            "gap": 0,
+            "positions": [
+              {
+                "position": 1,
+                "count": 2,
+                "rank": 5
+              },
+              {
+                "position": 2,
+                "count": 3,
+                "rank": 1
+              }
+            ],
+            "positionScore": 4,
+            "selected": true,
+            "previous": true
+          },
+          {
+            "number": 10,
+            "tier": "A",
+            "count": 3,
+            "gap": 7,
+            "positions": [
+              {
+                "position": 1,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 2,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 3,
+                "count": 1,
+                "rank": 7
+              }
+            ],
+            "positionScore": 0,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 11,
+            "tier": "S",
+            "count": 7,
+            "gap": 8,
+            "positions": [
+              {
+                "position": 2,
+                "count": 3,
+                "rank": 1
+              },
+              {
+                "position": 3,
+                "count": 3,
+                "rank": 2
+              },
+              {
+                "position": 4,
+                "count": 1,
+                "rank": 7
+              }
+            ],
+            "positionScore": 7,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 12,
+            "tier": "B",
+            "count": 1,
+            "gap": 9,
+            "positions": [
+              {
+                "position": 3,
+                "count": 1,
+                "rank": 7
+              }
+            ],
+            "positionScore": 0,
+            "selected": false,
+            "previous": false
+          },
+          {
+            "number": 13,
+            "tier": "A",
+            "count": 4,
+            "gap": 0,
+            "positions": [
+              {
+                "position": 1,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 2,
+                "count": 2,
+                "rank": 4
+              },
+              {
+                "position": 3,
+                "count": 1,
+                "rank": 7
+              }
+            ],
+            "positionScore": 1,
+            "selected": true,
+            "previous": true
+          },
+          {
+            "number": 14,
+            "tier": "S",
+            "count": 6,
+            "gap": 1,
+            "positions": [
+              {
+                "position": 1,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 2,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 3,
+                "count": 4,
+                "rank": 1
+              }
+            ],
+            "positionScore": 5,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 15,
+            "tier": "S",
+            "count": 6,
+            "gap": 3,
+            "positions": [
+              {
+                "position": 1,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 2,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 3,
+                "count": 3,
+                "rank": 2
+              },
+              {
+                "position": 4,
+                "count": 1,
+                "rank": 7
+              }
+            ],
+            "positionScore": 3,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 16,
+            "tier": "A",
+            "count": 3,
+            "gap": 13,
+            "positions": [
+              {
+                "position": 2,
+                "count": 2,
+                "rank": 4
+              },
+              {
+                "position": 4,
+                "count": 1,
+                "rank": 7
+              }
+            ],
+            "positionScore": 0,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 17,
+            "tier": "B",
+            "count": 1,
+            "gap": 15,
+            "positions": [
+              {
+                "position": 2,
+                "count": 1,
+                "rank": 7
+              }
+            ],
+            "positionScore": 0,
+            "selected": false,
+            "previous": false
+          },
+          {
+            "number": 18,
+            "tier": "B",
+            "count": 1,
+            "gap": 11,
+            "positions": [
+              {
+                "position": 4,
+                "count": 1,
+                "rank": 7
+              }
+            ],
+            "positionScore": 0,
+            "selected": false,
+            "previous": false
+          },
+          {
+            "number": 19,
+            "tier": "A",
+            "count": 3,
+            "gap": 12,
+            "positions": [
+              {
+                "position": 3,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 4,
+                "count": 2,
+                "rank": 4
+              }
+            ],
+            "positionScore": 2,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 20,
+            "tier": "A",
+            "count": 3,
+            "gap": 4,
+            "positions": [
+              {
+                "position": 2,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 3,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 4,
+                "count": 1,
+                "rank": 7
+              }
+            ],
+            "positionScore": 0,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 21,
+            "tier": "S",
+            "count": 5,
+            "gap": 0,
+            "positions": [
+              {
+                "position": 3,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 4,
+                "count": 3,
+                "rank": 3
+              },
+              {
+                "position": 5,
+                "count": 1,
+                "rank": 8
+              }
+            ],
+            "positionScore": 3,
+            "selected": true,
+            "previous": true
+          },
+          {
+            "number": 22,
+            "tier": "A",
+            "count": 3,
+            "gap": 4,
+            "positions": [
+              {
+                "position": 3,
+                "count": 3,
+                "rank": 2
+              }
+            ],
+            "positionScore": 2,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 23,
+            "tier": "S",
+            "count": 6,
+            "gap": 1,
+            "positions": [
+              {
+                "position": 3,
+                "count": 2,
+                "rank": 5
+              },
+              {
+                "position": 4,
+                "count": 4,
+                "rank": 1
+              }
+            ],
+            "positionScore": 5,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 24,
+            "tier": "A",
+            "count": 4,
+            "gap": 2,
+            "positions": [
+              {
+                "position": 1,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 5,
+                "count": 3,
+                "rank": 1
+              }
+            ],
+            "positionScore": 5,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 25,
+            "tier": "B",
+            "count": 2,
+            "gap": 8,
+            "positions": [
+              {
+                "position": 4,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 5,
+                "count": 1,
+                "rank": 8
+              }
+            ],
+            "positionScore": 0,
+            "selected": false,
+            "previous": false
+          },
+          {
+            "number": 26,
+            "tier": "B",
+            "count": 2,
+            "gap": 5,
+            "positions": [
+              {
+                "position": 4,
+                "count": 2,
+                "rank": 4
+              }
+            ],
+            "positionScore": 1,
+            "selected": false,
+            "previous": false
+          },
+          {
+            "number": 27,
+            "tier": "A",
+            "count": 3,
+            "gap": 3,
+            "positions": [
+              {
+                "position": 5,
+                "count": 2,
+                "rank": 5
+              },
+              {
+                "position": 6,
+                "count": 1,
+                "rank": 8
+              }
+            ],
+            "positionScore": 1,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 28,
+            "tier": "B",
+            "count": 1,
+            "gap": 9,
+            "positions": [
+              {
+                "position": 5,
+                "count": 1,
+                "rank": 8
+              }
+            ],
+            "positionScore": 0,
+            "selected": false,
+            "previous": false
+          },
+          {
+            "number": 29,
+            "tier": "A",
+            "count": 3,
+            "gap": 6,
+            "positions": [
+              {
+                "position": 4,
+                "count": 2,
+                "rank": 4
+              },
+              {
+                "position": 6,
+                "count": 1,
+                "rank": 8
+              }
+            ],
+            "positionScore": 0,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 30,
+            "tier": "B",
+            "count": 1,
+            "gap": 1,
+            "positions": [
+              {
+                "position": 5,
+                "count": 1,
+                "rank": 8
+              }
+            ],
+            "positionScore": 0,
+            "selected": false,
+            "previous": false
+          },
+          {
+            "number": 31,
+            "tier": "B",
+            "count": 2,
+            "gap": 17,
+            "positions": [
+              {
+                "position": 5,
+                "count": 2,
+                "rank": 5
+              }
+            ],
+            "positionScore": 0,
+            "selected": false,
+            "previous": false
+          },
+          {
+            "number": 32,
+            "tier": "A",
+            "count": 3,
+            "gap": 2,
+            "positions": [
+              {
+                "position": 2,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 4,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 6,
+                "count": 1,
+                "rank": 8
+              }
+            ],
+            "positionScore": 0,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 33,
+            "tier": "B",
+            "count": 2,
+            "gap": 2,
+            "positions": [
+              {
+                "position": 3,
+                "count": 1,
+                "rank": 7
+              },
+              {
+                "position": 6,
+                "count": 1,
+                "rank": 8
+              }
+            ],
+            "positionScore": 0,
+            "selected": false,
+            "previous": false
+          },
+          {
+            "number": 34,
+            "tier": "S",
+            "count": 5,
+            "gap": 2,
+            "positions": [
+              {
+                "position": 4,
+                "count": 4,
+                "rank": 1
+              },
+              {
+                "position": 5,
+                "count": 1,
+                "rank": 8
+              }
+            ],
+            "positionScore": 4,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 35,
+            "tier": "S",
+            "count": 5,
+            "gap": 1,
+            "positions": [
+              {
+                "position": 5,
+                "count": 3,
+                "rank": 1
+              },
+              {
+                "position": 6,
+                "count": 2,
+                "rank": 5
+              }
+            ],
+            "positionScore": 5,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 36,
+            "tier": "A",
+            "count": 4,
+            "gap": 2,
+            "positions": [
+              {
+                "position": 5,
+                "count": 3,
+                "rank": 1
+              },
+              {
+                "position": 6,
+                "count": 1,
+                "rank": 8
+              }
+            ],
+            "positionScore": 3,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 37,
+            "tier": "A",
+            "count": 4,
+            "gap": 8,
+            "positions": [
+              {
+                "position": 5,
+                "count": 1,
+                "rank": 8
+              },
+              {
+                "position": 6,
+                "count": 3,
+                "rank": 1
+              }
+            ],
+            "positionScore": 5,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 38,
+            "tier": "A",
+            "count": 3,
+            "gap": 4,
+            "positions": [
+              {
+                "position": 5,
+                "count": 2,
+                "rank": 5
+              },
+              {
+                "position": 6,
+                "count": 1,
+                "rank": 8
+              }
+            ],
+            "positionScore": 0,
+            "selected": false,
+            "previous": false
+          },
+          {
+            "number": 39,
+            "tier": "B",
+            "count": 2,
+            "gap": 4,
+            "positions": [
+              {
+                "position": 6,
+                "count": 2,
+                "rank": 5
+              }
+            ],
+            "positionScore": 0,
+            "selected": false,
+            "previous": false
+          },
+          {
+            "number": 40,
+            "tier": "S",
+            "count": 6,
+            "gap": 0,
+            "positions": [
+              {
+                "position": 5,
+                "count": 3,
+                "rank": 1
+              },
+              {
+                "position": 6,
+                "count": 3,
+                "rank": 1
+              }
+            ],
+            "positionScore": 6,
+            "selected": true,
+            "previous": true
+          },
+          {
+            "number": 41,
+            "tier": "A",
+            "count": 3,
+            "gap": 0,
+            "positions": [
+              {
+                "position": 6,
+                "count": 3,
+                "rank": 1
+              }
+            ],
+            "positionScore": 3,
+            "selected": true,
+            "previous": true
+          },
+          {
+            "number": 42,
+            "tier": "A",
+            "count": 3,
+            "gap": 3,
+            "positions": [
+              {
+                "position": 6,
+                "count": 3,
+                "rank": 1
+              }
+            ],
+            "positionScore": 2,
+            "selected": true,
+            "previous": false
+          },
+          {
+            "number": 43,
+            "tier": "B",
+            "count": 2,
+            "gap": 18,
+            "positions": [
+              {
+                "position": 6,
+                "count": 2,
+                "rank": 5
+              }
+            ],
+            "positionScore": 0,
+            "selected": false,
+            "previous": false
+          }
+        ],
+        "selectionVersion": "sa-position-v2"
+      },
+      "numbers3": {
+        "top": [
+          {
+            "position": 1,
+            "top": [
+              {
+                "digit": 6,
+                "count": 5,
+                "rate": 20.8,
+                "score": 2.565,
+                "signals": [
+                  "S",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 2,
+                "count": 4,
+                "rate": 16.7,
+                "score": 2,
+                "signals": [
+                  "A",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 1,
+                "count": 3,
+                "rate": 12.5,
+                "score": 2,
+                "signals": [
+                  "A",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 4,
+                "count": 2,
+                "rate": 8.3,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 0,
+                "count": 1,
+                "rate": 4.2,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              }
+            ]
+          },
+          {
+            "position": 2,
+            "top": [
+              {
+                "digit": 6,
+                "count": 5,
+                "rate": 20.8,
+                "score": 2.565,
+                "signals": [
+                  "S",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 3,
+                "count": 4,
+                "rate": 16.7,
+                "score": 2.565,
+                "signals": [
+                  "A",
+                  "引っ張り",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 1,
+                "count": 4,
+                "rate": 16.7,
+                "score": 2,
+                "signals": [
+                  "A",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 0,
+                "count": 2,
+                "rate": 8.3,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 9,
+                "count": 1,
+                "rate": 4.2,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              }
+            ]
+          },
+          {
+            "position": 3,
+            "top": [
+              {
+                "digit": 3,
+                "count": 7,
+                "rate": 29.2,
+                "score": 2.565,
+                "signals": [
+                  "S",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 7,
+                "count": 2,
+                "rate": 8.3,
+                "score": 1.565,
+                "signals": [
+                  "引っ張り",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 6,
+                "count": 0,
+                "rate": 0,
+                "score": 1.565,
+                "signals": [
+                  "引っ張り",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 4,
+                "count": 4,
+                "rate": 16.7,
+                "score": 1,
+                "signals": [
+                  "A"
+                ]
+              },
+              {
+                "digit": 5,
+                "count": 4,
+                "rate": 16.7,
+                "score": 1,
+                "signals": [
+                  "A"
+                ]
+              }
+            ]
+          }
+        ],
+        "ranking": [
+          {
+            "position": 1,
+            "top": [
+              {
+                "digit": 6,
+                "count": 5,
+                "rate": 20.8,
+                "score": 2.565,
+                "signals": [
+                  "S",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 2,
+                "count": 4,
+                "rate": 16.7,
+                "score": 2,
+                "signals": [
+                  "A",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 1,
+                "count": 3,
+                "rate": 12.5,
+                "score": 2,
+                "signals": [
+                  "A",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 4,
+                "count": 2,
+                "rate": 8.3,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 0,
+                "count": 1,
+                "rate": 4.2,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 7,
+                "count": 2,
+                "rate": 8.3,
+                "score": 0.565,
+                "signals": [
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 3,
+                "count": 1,
+                "rate": 4.2,
+                "score": 0.565,
+                "signals": [
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 5,
+                "count": 2,
+                "rate": 8.3,
+                "score": 0,
+                "signals": []
+              },
+              {
+                "digit": 8,
+                "count": 2,
+                "rate": 8.3,
+                "score": 0,
+                "signals": []
+              },
+              {
+                "digit": 9,
+                "count": 2,
+                "rate": 8.3,
+                "score": 0,
+                "signals": []
+              }
+            ]
+          },
+          {
+            "position": 2,
+            "top": [
+              {
+                "digit": 6,
+                "count": 5,
+                "rate": 20.8,
+                "score": 2.565,
+                "signals": [
+                  "S",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 3,
+                "count": 4,
+                "rate": 16.7,
+                "score": 2.565,
+                "signals": [
+                  "A",
+                  "引っ張り",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 1,
+                "count": 4,
+                "rate": 16.7,
+                "score": 2,
+                "signals": [
+                  "A",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 0,
+                "count": 2,
+                "rate": 8.3,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 9,
+                "count": 1,
+                "rate": 4.2,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 7,
+                "count": 2,
+                "rate": 8.3,
+                "score": 0.565,
+                "signals": [
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 4,
+                "count": 2,
+                "rate": 8.3,
+                "score": 0,
+                "signals": []
+              },
+              {
+                "digit": 8,
+                "count": 2,
+                "rate": 8.3,
+                "score": 0,
+                "signals": []
+              },
+              {
+                "digit": 2,
+                "count": 1,
+                "rate": 4.2,
+                "score": 0,
+                "signals": []
+              },
+              {
+                "digit": 5,
+                "count": 1,
+                "rate": 4.2,
+                "score": 0,
+                "signals": []
+              }
+            ]
+          },
+          {
+            "position": 3,
+            "top": [
+              {
+                "digit": 3,
+                "count": 7,
+                "rate": 29.2,
+                "score": 2.565,
+                "signals": [
+                  "S",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 7,
+                "count": 2,
+                "rate": 8.3,
+                "score": 1.565,
+                "signals": [
+                  "引っ張り",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 6,
+                "count": 0,
+                "rate": 0,
+                "score": 1.565,
+                "signals": [
+                  "引っ張り",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 4,
+                "count": 4,
+                "rate": 16.7,
+                "score": 1,
+                "signals": [
+                  "A"
+                ]
+              },
+              {
+                "digit": 5,
+                "count": 4,
+                "rate": 16.7,
+                "score": 1,
+                "signals": [
+                  "A"
+                ]
+              },
+              {
+                "digit": 0,
+                "count": 1,
+                "rate": 4.2,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 8,
+                "count": 0,
+                "rate": 0,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 1,
+                "count": 2,
+                "rate": 8.3,
+                "score": 0,
+                "signals": []
+              },
+              {
+                "digit": 2,
+                "count": 2,
+                "rate": 8.3,
+                "score": 0,
+                "signals": []
+              },
+              {
+                "digit": 9,
+                "count": 2,
+                "rate": 8.3,
+                "score": 0,
+                "signals": []
+              }
+            ]
+          }
+        ],
+        "gaps": [
+          {
+            "0": 16,
+            "1": 1,
+            "2": 8,
+            "3": 4,
+            "4": 3,
+            "5": 5,
+            "6": 10,
+            "7": 0,
+            "8": 7,
+            "9": 13
+          },
+          {
+            "0": 18,
+            "1": 5,
+            "2": 14,
+            "3": 3,
+            "4": 21,
+            "5": 1,
+            "6": 0,
+            "7": 4,
+            "8": 2,
+            "9": 17
+          },
+          {
+            "0": 20,
+            "1": 10,
+            "2": 9,
+            "3": 0,
+            "4": 3,
+            "5": 5,
+            "6": 33,
+            "7": 8,
+            "8": 37,
+            "9": 14
+          }
+        ],
+        "tickets": [
+          [
+            6,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            6,
+            5
+          ]
+        ]
+      },
+      "numbers4": {
+        "top": [
+          {
+            "position": 1,
+            "top": [
+              {
+                "digit": 2,
+                "count": 7,
+                "rate": 29.2,
+                "score": 2.826,
+                "signals": [
+                  "S",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 9,
+                "count": 3,
+                "rate": 12.5,
+                "score": 2.826,
+                "signals": [
+                  "A",
+                  "引っ張り",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 1,
+                "count": 5,
+                "rate": 20.8,
+                "score": 2,
+                "signals": [
+                  "S"
+                ]
+              },
+              {
+                "digit": 4,
+                "count": 4,
+                "rate": 16.7,
+                "score": 1,
+                "signals": [
+                  "A"
+                ]
+              },
+              {
+                "digit": 6,
+                "count": 2,
+                "rate": 8.3,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              }
+            ]
+          },
+          {
+            "position": 2,
+            "top": [
+              {
+                "digit": 9,
+                "count": 5,
+                "rate": 20.8,
+                "score": 2.826,
+                "signals": [
+                  "S",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 4,
+                "count": 3,
+                "rate": 12.5,
+                "score": 2,
+                "signals": [
+                  "A",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 6,
+                "count": 3,
+                "rate": 12.5,
+                "score": 2,
+                "signals": [
+                  "A",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 2,
+                "count": 1,
+                "rate": 4.2,
+                "score": 1.826,
+                "signals": [
+                  "引っ張り",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 8,
+                "count": 4,
+                "rate": 16.7,
+                "score": 1,
+                "signals": [
+                  "A"
+                ]
+              }
+            ]
+          },
+          {
+            "position": 3,
+            "top": [
+              {
+                "digit": 2,
+                "count": 5,
+                "rate": 20.8,
+                "score": 2.826,
+                "signals": [
+                  "S",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 4,
+                "count": 4,
+                "rate": 16.7,
+                "score": 2,
+                "signals": [
+                  "A",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 0,
+                "count": 4,
+                "rate": 16.7,
+                "score": 1.826,
+                "signals": [
+                  "A",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 6,
+                "count": 3,
+                "rate": 12.5,
+                "score": 1,
+                "signals": [
+                  "A"
+                ]
+              },
+              {
+                "digit": 3,
+                "count": 2,
+                "rate": 8.3,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              }
+            ]
+          },
+          {
+            "position": 4,
+            "top": [
+              {
+                "digit": 6,
+                "count": 4,
+                "rate": 16.7,
+                "score": 2,
+                "signals": [
+                  "A",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 0,
+                "count": 3,
+                "rate": 12.5,
+                "score": 1.826,
+                "signals": [
+                  "A",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 9,
+                "count": 3,
+                "rate": 12.5,
+                "score": 1.826,
+                "signals": [
+                  "A",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 2,
+                "count": 2,
+                "rate": 8.3,
+                "score": 1.826,
+                "signals": [
+                  "引っ張り",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 1,
+                "count": 4,
+                "rate": 16.7,
+                "score": 1,
+                "signals": [
+                  "A"
+                ]
+              }
+            ]
+          }
+        ],
+        "ranking": [
+          {
+            "position": 1,
+            "top": [
+              {
+                "digit": 2,
+                "count": 7,
+                "rate": 29.2,
+                "score": 2.826,
+                "signals": [
+                  "S",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 9,
+                "count": 3,
+                "rate": 12.5,
+                "score": 2.826,
+                "signals": [
+                  "A",
+                  "引っ張り",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 1,
+                "count": 5,
+                "rate": 20.8,
+                "score": 2,
+                "signals": [
+                  "S"
+                ]
+              },
+              {
+                "digit": 4,
+                "count": 4,
+                "rate": 16.7,
+                "score": 1,
+                "signals": [
+                  "A"
+                ]
+              },
+              {
+                "digit": 6,
+                "count": 2,
+                "rate": 8.3,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 5,
+                "count": 1,
+                "rate": 4.2,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 7,
+                "count": 1,
+                "rate": 4.2,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 0,
+                "count": 0,
+                "rate": 0,
+                "score": 0.826,
+                "signals": [
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 3,
+                "count": 1,
+                "rate": 4.2,
+                "score": 0,
+                "signals": []
+              },
+              {
+                "digit": 8,
+                "count": 0,
+                "rate": 0,
+                "score": 0,
+                "signals": []
+              }
+            ]
+          },
+          {
+            "position": 2,
+            "top": [
+              {
+                "digit": 9,
+                "count": 5,
+                "rate": 20.8,
+                "score": 2.826,
+                "signals": [
+                  "S",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 4,
+                "count": 3,
+                "rate": 12.5,
+                "score": 2,
+                "signals": [
+                  "A",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 6,
+                "count": 3,
+                "rate": 12.5,
+                "score": 2,
+                "signals": [
+                  "A",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 2,
+                "count": 1,
+                "rate": 4.2,
+                "score": 1.826,
+                "signals": [
+                  "引っ張り",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 8,
+                "count": 4,
+                "rate": 16.7,
+                "score": 1,
+                "signals": [
+                  "A"
+                ]
+              },
+              {
+                "digit": 1,
+                "count": 3,
+                "rate": 12.5,
+                "score": 1,
+                "signals": [
+                  "A"
+                ]
+              },
+              {
+                "digit": 3,
+                "count": 2,
+                "rate": 8.3,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 0,
+                "count": 0,
+                "rate": 0,
+                "score": 0.826,
+                "signals": [
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 7,
+                "count": 2,
+                "rate": 8.3,
+                "score": 0,
+                "signals": []
+              },
+              {
+                "digit": 5,
+                "count": 1,
+                "rate": 4.2,
+                "score": 0,
+                "signals": []
+              }
+            ]
+          },
+          {
+            "position": 3,
+            "top": [
+              {
+                "digit": 2,
+                "count": 5,
+                "rate": 20.8,
+                "score": 2.826,
+                "signals": [
+                  "S",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 4,
+                "count": 4,
+                "rate": 16.7,
+                "score": 2,
+                "signals": [
+                  "A",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 0,
+                "count": 4,
+                "rate": 16.7,
+                "score": 1.826,
+                "signals": [
+                  "A",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 6,
+                "count": 3,
+                "rate": 12.5,
+                "score": 1,
+                "signals": [
+                  "A"
+                ]
+              },
+              {
+                "digit": 3,
+                "count": 2,
+                "rate": 8.3,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 5,
+                "count": 1,
+                "rate": 4.2,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 7,
+                "count": 1,
+                "rate": 4.2,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 9,
+                "count": 0,
+                "rate": 0,
+                "score": 0.826,
+                "signals": [
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 1,
+                "count": 2,
+                "rate": 8.3,
+                "score": 0,
+                "signals": []
+              },
+              {
+                "digit": 8,
+                "count": 2,
+                "rate": 8.3,
+                "score": 0,
+                "signals": []
+              }
+            ]
+          },
+          {
+            "position": 4,
+            "top": [
+              {
+                "digit": 6,
+                "count": 4,
+                "rate": 16.7,
+                "score": 2,
+                "signals": [
+                  "A",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 0,
+                "count": 3,
+                "rate": 12.5,
+                "score": 1.826,
+                "signals": [
+                  "A",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 9,
+                "count": 3,
+                "rate": 12.5,
+                "score": 1.826,
+                "signals": [
+                  "A",
+                  "引っ張り"
+                ]
+              },
+              {
+                "digit": 2,
+                "count": 2,
+                "rate": 8.3,
+                "score": 1.826,
+                "signals": [
+                  "引っ張り",
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 1,
+                "count": 4,
+                "rate": 16.7,
+                "score": 1,
+                "signals": [
+                  "A"
+                ]
+              },
+              {
+                "digit": 3,
+                "count": 2,
+                "rate": 8.3,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 4,
+                "count": 2,
+                "rate": 8.3,
+                "score": 1,
+                "signals": [
+                  "風車盤"
+                ]
+              },
+              {
+                "digit": 8,
+                "count": 2,
+                "rate": 8.3,
+                "score": 0,
+                "signals": []
+              },
+              {
+                "digit": 5,
+                "count": 1,
+                "rate": 4.2,
+                "score": 0,
+                "signals": []
+              },
+              {
+                "digit": 7,
+                "count": 1,
+                "rate": 4.2,
+                "score": 0,
+                "signals": []
+              }
+            ]
+          }
+        ],
+        "gaps": [
+          {
+            "0": 27,
+            "1": 11,
+            "2": 0,
+            "3": 18,
+            "4": 3,
+            "5": 19,
+            "6": 13,
+            "7": 4,
+            "8": 31,
+            "9": 7
+          },
+          {
+            "0": 41,
+            "1": 1,
+            "2": 6,
+            "3": 10,
+            "4": 4,
+            "5": 7,
+            "6": 3,
+            "7": 17,
+            "8": 9,
+            "9": 0
+          },
+          {
+            "0": 0,
+            "1": 4,
+            "2": 1,
+            "3": 15,
+            "4": 7,
+            "5": 8,
+            "6": 6,
+            "7": 12,
+            "8": 3,
+            "9": 29
+          },
+          {
+            "0": 1,
+            "1": 2,
+            "2": 9,
+            "3": 10,
+            "4": 11,
+            "5": 13,
+            "6": 3,
+            "7": 14,
+            "8": 6,
+            "9": 0
+          }
+        ],
+        "tickets": [
+          [
+            2,
+            9,
+            2,
+            6
+          ],
+          [
+            9,
+            4,
+            2,
+            0
+          ],
+          [
+            2,
+            9,
+            4,
+            9
+          ],
+          [
+            9,
+            6,
+            0,
+            2
+          ],
+          [
+            1,
+            9,
+            2,
+            6
+          ],
+          [
+            2,
+            2,
+            4,
+            0
+          ],
+          [
+            9,
+            6,
+            2,
+            9
+          ],
+          [
+            1,
+            4,
+            0,
+            2
+          ],
+          [
+            2,
+            9,
+            4,
+            6
+          ],
+          [
+            9,
+            2,
+            3,
+            1
+          ]
+        ]
+      }
+    }
   }
 }
