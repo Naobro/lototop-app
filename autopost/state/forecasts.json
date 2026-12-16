@@ -142024,7 +142024,7 @@
     "date": "2026-12-17",
     "basisDate": "2026-12-16",
     "version": "24-transition-sa-position-v2",
-    "published": false,
+    "published": true,
     "games": {
       "loto6": {
         "selection": {
@@ -144943,6 +144943,8 @@
           ]
         ]
       }
-    }
+    },
+    "noteKey": "na1a7f867177e",
+    "source": "https://note.com/naobillion/n/na1a7f867177e"
   }
 }
