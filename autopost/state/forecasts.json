@@ -163460,7 +163460,7 @@
     "date": "2026-12-29",
     "basisDate": "2026-12-28",
     "version": "24-transition-sa-position-v2",
-    "published": false,
+    "published": true,
     "games": {
       "miniloto": {
         "selection": {
@@ -166060,6 +166060,8 @@
           ]
         ]
       }
-    }
+    },
+    "noteKey": "nbd083c878b3e",
+    "source": "https://note.com/naobillion/n/nbd083c878b3e"
   }
 }
