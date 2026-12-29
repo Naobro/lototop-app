@@ -166068,7 +166068,7 @@
     "date": "2026-12-30",
     "basisDate": "2026-12-29",
     "version": "24-transition-sa-position-v2",
-    "published": false,
+    "published": true,
     "games": {
       "numbers3": {
         "top": [
@@ -167299,6 +167299,8 @@
           ]
         ]
       }
-    }
+    },
+    "noteKey": "nb2858e2b5143",
+    "source": "https://note.com/naobillion/n/nb2858e2b5143"
   }
 }
